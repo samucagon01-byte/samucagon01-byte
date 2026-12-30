@@ -36,6 +36,12 @@
   <img src="./github-metrics-habits.svg" alt="Coding habits metrics" width="49%" />
 </p>
 
+## Contribution snake
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/samucagon01-byte/samucagon01-byte/output/snake.svg" alt="Snake eating my contributions" />
+</p>
+
 ---
 
 <p align="center">
